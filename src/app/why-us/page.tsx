@@ -20,7 +20,7 @@ import { EV, STATS } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Why Us",
   description:
-    "The Hanczaryk Method: neurology, spinal biomechanics, and 48 years of combined practice. How it compares to open back surgery. Call 810.584.7170.",
+    "The Hanczaryk Method: neurology, spinal biomechanics, and 74 years of combined practice. How it compares to open back surgery. Call 810.584.7170.",
   alternates: { canonical: "/why-us/" },
 };
 
@@ -87,7 +87,7 @@ export default function WhyUsPage() {
             <p className="text-quote">
               &ldquo;The Hanczaryk Method lies at the core of our exceptional
               results. The Hanczaryk Method blends neurology, spinal
-              biomechanics and over 48 years of combined chiropractic practice
+              biomechanics and 74 years of combined chiropractic practice
               along with true Computerized Non-Surgical Spinal Decompression
               for those serious debilitating disc issues, stenosis and/ or
               radicular extremity pain.&rdquo;

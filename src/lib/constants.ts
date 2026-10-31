@@ -212,6 +212,6 @@ export type TelLocation = "header" | "hero" | "sticky" | "body" | "footer";
 export const STATS = {
   success: { value: 90, decimals: 0, suffix: "%", caption: "method success rate" },
   satisfaction: { value: 94, decimals: 0, suffix: "%", caption: "patient satisfaction" },
-  years: { value: 48, decimals: 0, suffix: "", caption: "years combined practice" },
+  years: { value: 74, decimals: 0, suffix: "", caption: "years combined practice" },
   since: { value: 1976, decimals: 0, suffix: "", caption: "caring for spines since" },
 } as const;

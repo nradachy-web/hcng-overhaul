@@ -337,7 +337,7 @@ export default function MeetTheTeamPage() {
       <Band tone="espresso">
         <Reveal className="max-w-2xl">
           <h2 className="text-h2s">
-            48 years of combined practice. One phone number.
+            74 years of combined practice. One phone number.
           </h2>
           <p className="text-body mt-4 text-paper-50/80">
             Call <TelText location="body" />. Or send the form and we will
