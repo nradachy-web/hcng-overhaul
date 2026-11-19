@@ -3,7 +3,7 @@ import { Band, Rule } from "@/components/Band";
 import { TelText } from "@/components/Button";
 import { SlimHero } from "@/components/PageHero";
 import { StickyCallBar } from "@/components/StickyCallBar";
-import { FAX_DISPLAY } from "@/lib/constants";
+import { EMAIL, EMAIL_MAILTO, FAX_DISPLAY } from "@/lib/constants";
 
 /**
  * /hipaa/ (DESIGN_DIRECTION 8.12): quiet text page on the shared legal
@@ -11,12 +11,16 @@ import { FAX_DISPLAY } from "@/lib/constants";
  * defect where it said Terms And Conditions. The source copy's en dashes
  * become bold lead-ins per the no-dash rule; the wording stays verbatim.
  * Fax 810.584.7173 renders here and nowhere else.
+ * 11.19.2026: Privacy Officer named with office contact (HIPAA requires the
+ * notice to name a contact; requested by the office, Kelli Madden).
  */
+
+const PRIVACY_OFFICER = "Kelli Madden";
 
 export const metadata: Metadata = {
   title: "HIPAA Privacy Notice",
   description:
-    "HIPAA Notice of Privacy Practices for Hanczaryk Chiropractic Neurology Group, updated 2.13.2026. How your medical information may be used and disclosed.",
+    "HIPAA Notice of Privacy Practices for Hanczaryk Chiropractic Neurology Group, updated 11.19.2026. How your medical information may be used and disclosed, and how to contact our Privacy Officer.",
   alternates: { canonical: "/hipaa/" },
 };
 
@@ -60,7 +64,7 @@ export default function HipaaPage() {
       <Band tone="plaster">
         <article className="measure mx-auto">
           <p className="text-mono-cap text-(--muted) uppercase">
-            Updated 2.13.2026
+            Updated 11.19.2026
           </p>
           <p className="text-body mt-4 font-semibold">
             PLEASE REVIEW THIS NOTICE CAREFULLY. IT DESCRIBES HOW YOUR MEDICAL
@@ -80,6 +84,37 @@ export default function HipaaPage() {
               other purposes permitted or required by law. This Notice also
               details your rights regarding your PHI.
             </P>
+          </Section>
+
+          <Section title="Privacy Officer">
+            <P>
+              The Practice&rsquo;s Privacy Officer is{" "}
+              <strong className="font-semibold">{PRIVACY_OFFICER}</strong>.
+              Written requests, complaints, and questions about this Notice or
+              your privacy rights should be directed to the Privacy Officer
+              at:
+            </P>
+            <address className="text-body mt-4 not-italic">
+              <p className="font-semibold">
+                {PRIVACY_OFFICER}, Privacy Officer
+              </p>
+              <p>Hanczaryk Chiropractic Neurology Group</p>
+              <p>8185 Holly Road, Suite 14</p>
+              <p>Grand Blanc, MI 48439</p>
+              <p className="mt-3">
+                Phone: <TelText location="body" />
+              </p>
+              <p>Fax: {FAX_DISPLAY}</p>
+              <p>
+                Email:{" "}
+                <a
+                  href={EMAIL_MAILTO}
+                  className="font-semibold text-(--link) underline decoration-1 underline-offset-4"
+                >
+                  {EMAIL}
+                </a>
+              </p>
+            </address>
           </Section>
 
           <Section title="Use or Disclosure of PHI">
@@ -436,7 +471,8 @@ export default function HipaaPage() {
               <Item lead="More Information">
                 To obtain more information, or have your questions about your
                 rights answered, please contact the Practice&rsquo;s Privacy
-                Officer.
+                Officer, {PRIVACY_OFFICER}, at <TelText location="body" /> or
+                in writing at the address above.
               </Item>
             </ul>
           </Section>
@@ -482,7 +518,8 @@ export default function HipaaPage() {
               Hanczaryk Chiropractic Neurology Group
             </p>
             <p>Dr. Christine Hanczaryk</p>
-            <p>8185 Holly Road</p>
+            <p>Privacy Officer: {PRIVACY_OFFICER}</p>
+            <p>8185 Holly Road, Suite 14</p>
             <p>Grand Blanc, MI 48439</p>
             <p className="mt-3">
               Phone: <TelText location="body" />
