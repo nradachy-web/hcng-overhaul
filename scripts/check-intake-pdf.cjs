@@ -42,6 +42,7 @@ Object.assign(allFields, {
   sex: "F", has_second_complaint: "Yes", vitamins: "No", height: "5 ft 7", weight: "150",
   address: "TEST ONLY", city: "TEST", zip: "00000", ssn: "",
   medications: "TEST ONLY. No actual patient information.",
+  family_doctor_contact: "TEST ONLY, 100 Example Road, Grand Blanc MI 48439, 000-000-0000",
   c1_associated_desc: "Synthetic test of the main complaint answer lines.",
   c2_associated_desc: "Synthetic test of the second complaint answer lines.",
 });

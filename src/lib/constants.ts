@@ -93,6 +93,12 @@ export const SOCIALS = [
     /** TikTok outbound links fire the tiktok_out GA4 event. */
     tiktok: true,
   },
+  /** Her NeuroChiro directory profile. Swap in the official badge once the
+   *  office sends the code from the NeuroChiro doctor portal (Network). */
+  {
+    label: "NeuroChiro",
+    href: "https://www.neurochiro.co/directory/christine-hanczaryk-mwnjxuya",
+  },
 ] as const;
 
 export const TIKTOK_HANDLE = "@hcng.chiropractor_mi";
@@ -139,7 +145,7 @@ export const YOUTUBE_NSSD = "stb-zBsdS5E";
 
 /** The same versioned, four-page template used by the online intake. */
 export const NEW_PATIENT_FORMS_URL =
-  "/assets/forms/hcng-new-patient-form.pdf?v=20260924";
+  "/assets/forms/hcng-new-patient-form.pdf?v=20261214";
 
 /* ---------------------------------------------------------------- */
 /* Navigation                                                        */

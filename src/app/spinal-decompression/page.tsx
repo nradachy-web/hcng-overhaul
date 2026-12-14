@@ -342,6 +342,15 @@ export default function SpinalDecompressionPage() {
             />
           </div>
         </div>
+        {/* Sent by Kelli 2026-11-29 for the site; kept full frame, banner included. */}
+        <Reveal className="mt-14">
+          <Plate
+            src="/assets/images/dec14/christine-decompression-console.jpg"
+            alt="Dr. Christine Hanczaryk setting the decompression console for a patient on the table, with the office address and phone number below"
+            caption="Dr. Christine at the decompression console"
+            aspect="aspect-[16/9]"
+          />
+        </Reveal>
       </Band>
 
       {/* ARE YOU A CANDIDATE? The one dark band between light neighbors. */}

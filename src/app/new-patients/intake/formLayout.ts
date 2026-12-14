@@ -2,6 +2,8 @@
  * Answer positions on the four-page HCNG intake. PDF space is measured
  * from the bottom of a 612 x 792 page. Generated with the template by
  * scripts/repair-intake-layout.py from the original September 22 export.
+ * Kelli's November 24, 2026 revision (family doctor contact line on page
+ * four) is applied on top by scripts/revise-intake-2026-11-24.py.
  * Regenerate the PDF and this map together; do not move fields by hand.
  */
 
@@ -1651,17 +1653,11 @@ export const LAYOUT: Record<string, Target> = {
   "y": 250.27,
   "w": 176.3
  },
- "send_report": {
-  "Yes": {
-   "p": 4,
-   "x": 194.5,
-   "y": 239.07
-  },
-  "No": {
-   "p": 4,
-   "x": 240.9,
-   "y": 239.07
-  }
+ "family_doctor_contact": {
+  "p": 4,
+  "x": 178.0,
+  "y": 239.25,
+  "w": 328.6
  },
  "payment_person": {
   "p": 4,

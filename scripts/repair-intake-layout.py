@@ -1,7 +1,8 @@
 """Rebuild the four-page intake and its answer coordinates from the original.
 
 Run with Python and pypdf from the repository. The source revision is kept
-in git so repeated runs never compact an already corrected form.
+in git so repeated runs never compact an already corrected form. Then run
+scripts/revise-intake-2026-11-24.py to reapply Kelli's Nov 24 revision.
 """
 
 from io import BytesIO

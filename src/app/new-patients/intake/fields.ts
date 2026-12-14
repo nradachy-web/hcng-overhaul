@@ -321,8 +321,8 @@ export const SECTIONS: Section[] = [
     title: "Check any you have now or have had",
     fields: [
       { key: "symptoms", label: "Symptoms", kind: "checks", options: SYMPTOMS },
-      { key: "family_doctor", label: "Family doctor", kind: "text", half: true },
-      { key: "send_report", label: "Would you like us to send them a report?", kind: "yesno", half: true },
+      { key: "family_doctor", label: "Family doctor", kind: "text" },
+      { key: "family_doctor_contact", label: "Family doctor's address and phone number", kind: "text" },
       { key: "payment_person", label: "Name of person responsible for payment", kind: "text" },
     ],
   },
